@@ -13,6 +13,9 @@ module.exports = {
       backgroundImage: {
         'vp': 'linear-gradient(to right, #6C5CE7, #FF6EC7)',
       },
+      fontFamily: {
+        'custom': ['"Comic Sans MS"', 'cursive'],
+      },
     },
   },
   plugins: []

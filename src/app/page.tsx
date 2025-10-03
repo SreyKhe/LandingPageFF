@@ -1,24 +1,23 @@
 import Image from "next/image";
 import NavBar from "@/components/NavBar";
+import ScrollToTop from "@/components/ScrollToTop";
+import HeroBanner from "@/components/HeroBanner";
 
 export default function Home() {
   return (
    
     <div className="min-h-screen bg-gray-50 text-gray-900">
+      <NavBar />
       {/* Hero Section */}
-      <header className="bg-vp text-white py-16 text-center shadow-lg">
+      <header className="w-full h-[70vh] bg-gradient-to-r from-violet-600 to-pink-500 text-white py-16 text-center shadow-lg">
         <h1 className="text-5xl font-extrabold">Free Fire Diamond Top-up</h1>
         <p className="mt-4 text-lg text-pink-100">Fast • Secure • Trusted</p>
         <div className="mt-6 flex justify-center gap-4">
-          <span className="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-full text-sm">
-            🔒 100% Secure Payment
-          </span>
-          <span className="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-full text-sm">
-            ✅ Official & Reliable
-          </span>
+          {/* <HeroBanner /> */}
+
         </div>
       </header>
-
+      
       {/* Packages */}
       <section className="max-w-5xl mx-auto py-16 px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
         {[
@@ -45,6 +44,7 @@ export default function Home() {
       <footer className="text-center py-6 text-sm text-gray-500 border-t">
         © 2025 YourBrand • Secure & Trusted Top-up Service
       </footer>
+      <ScrollToTop />
     </div>
   );
 }
